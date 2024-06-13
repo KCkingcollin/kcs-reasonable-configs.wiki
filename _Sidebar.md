@@ -1,0 +1,5 @@
+- [Home](./Home)
+- [Installation](./Installation)
+- [Configuration](./Configuration)
+- Modules:
+    - [Keyboard Shortcuts](./Module:-keyboard-shortcuts)
