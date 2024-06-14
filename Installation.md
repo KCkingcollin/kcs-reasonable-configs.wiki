@@ -7,6 +7,8 @@ If you use arch you can use this script instead of doing all the steps individua
 
 You can do this in the terminal with:
 
+note: you'll need to install ``git``
+
 ```
 git clone -b stable https://github.com/KCkingcollin/kcs-reasonable-configs
 cd kcs-reasonable-configs
@@ -16,15 +18,14 @@ or for the dev branch (not recommended)
 git clone https://github.com/KCkingcollin/kcs-reasonable-configs
 cd kcs-reasonable-configs
 ```
-note: you'll need to install ``git``
 
 #### 2. Now run the script in a terminal (you will need to give sudo your password)
+
+note: MAKE SURE you do ``source`` rather than just running it normally.
 
 ```
 source Install.sh
 ```
-
-note: MAKE SURE you do ``source`` rather than just running it normally.
 
 That's it really, Just login normally.
 
@@ -38,6 +39,7 @@ note: Depending on the previous DE, you might get drooped into a black screen. D
 ### Dependencies
 #### Arch repos
 (I didn't check which repos, most likely a lot is in the extra repo)
+
 (there's a chance the dev branch will have different depends, check [updates](https://github.com/KCkingcollin/kcs-reasonable-configs/discussions/2) to see if I mention it there, other wise ask about it in a [Q&A](https://github.com/KCkingcollin/kcs-reasonable-configs/discussions/categories/q-a))
 ```
 hyprland
