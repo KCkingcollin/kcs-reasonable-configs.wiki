@@ -1,6 +1,6 @@
 Currently, the only extra configuration aside from what the apps individually offer is the accent script.
 
-You can find the configuration file for the in ~/.config/castle-shell/accent-color
+You can find the configuration file for it in ~/.config/castle-shell/accent-color
 
 Assuming you followed the [installation](https://github.com/KCkingcollin/kcs-reasonable-configs/wiki/Installation) instructions correctly then the script should be running already as a user service as theme-checker.service
 
