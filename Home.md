@@ -1,5 +1,3 @@
-# Home
-
 This wiki will give you general information about the different features and functions of these configs and scripts.
 
 For starters, you may want to check out the [installation](https://github.com/KCkingcollin/kcs-reasonable-configs/wiki/Installation) section to get started.

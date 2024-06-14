@@ -1,4 +1,3 @@
-# Installation
 If you're on something other than arch then I'm sorry to say I will not be able to help you.
 
 ## Install Script
