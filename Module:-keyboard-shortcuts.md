@@ -98,7 +98,7 @@ Super+left - movewindow left
 
 Super+right - movewindow right
 
-Super+up -movewindow up
+Super+up - movewindow up
 
 Super+down - movewindow down
 
