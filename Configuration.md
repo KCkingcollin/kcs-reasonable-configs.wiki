@@ -2,7 +2,7 @@ Currently, the only extra configuration aside from what the apps individually of
 
 You can find the configuration file for it in ``~/.config/castle-shell/accent-color``
 
-Assuming you followed the [installation](https://github.com/KCkingcollin/kcs-reasonable-configs/wiki/Installation) instructions correctly then the script should be running already as a user service as ``theme-checker.service``
+Assuming you followed the [installation](https://github.com/KCkingcollin/kcs-reasonable-configs/wiki/Installation) instructions correctly then the script should be running already as the user service ``theme-checker.service``
 
 Simply by changing the primary and secondary values in the ``accent-color`` file you can automatically theme you're entire system (working on a gtk theme, not yet ready)
 
