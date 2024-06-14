@@ -156,6 +156,10 @@ sudo cp color-checker.py /usr/bin/
 sudo mv /usr/bin/color-checker.py /usr/bin/color-checker 
 ```
 
+note:
+
+If for some reason you installed everything in Hyprland and haven't restated Hyprland you may want to do so now just in case.
+
 ### Set up
 
 #### 1. Hyprland
