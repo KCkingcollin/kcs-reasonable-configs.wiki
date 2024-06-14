@@ -13,6 +13,7 @@ https://rgbcolorpicker.com/
 Once you have your rgb values, you'll need to separate them with single spaces and no comma:
 
 R G B
+
 R G B
 
 example:
