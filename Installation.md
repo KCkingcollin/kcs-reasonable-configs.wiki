@@ -22,6 +22,7 @@ cd kcs-reasonable-configs
 #### 2. Now run the script in a terminal (you will need to give sudo your password)
 
 note: MAKE SURE you do ``source`` rather than just running it normally.
+note2: it should be possible to run the current script in main normally.
 
 ```
 source Install.sh
@@ -80,10 +81,11 @@ xdg-desktop-portal
 xdg-desktop-portal-gtk 
 xdg-user-dirs
 firefox
+go
 ```
 Easy commands you can Ctrl+C (Copy) Ctrl+Shift+v into your term
 ```
-sudo pacman -S hyprland hyprpaper waybar swaync playerctl polkit-gnome gnome-keyring pipewire wireplumber xdg-desktop-portal-hyprland otf-geist-mono-nerd otf-font-awesome pavucontrol nm-connection-editor networkmanager blueman git cpio meson cmake npm gtk2 gtk3 gtk4 hyprwayland-scanner rofi-wayland neovim kitty zsh zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search neofetch python xdg-desktop-portal xdg-desktop-portal-gtk xdg-user-dirs firefox
+sudo pacman -S hyprland hyprpaper waybar swaync playerctl polkit-gnome gnome-keyring pipewire wireplumber xdg-desktop-portal-hyprland otf-geist-mono-nerd otf-font-awesome pavucontrol nm-connection-editor networkmanager blueman git cpio meson cmake npm gtk2 gtk3 gtk4 hyprwayland-scanner rofi-wayland neovim kitty zsh zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search neofetch python xdg-desktop-portal xdg-desktop-portal-gtk xdg-user-dirs firefox go
 ```
 
 
@@ -118,6 +120,15 @@ hyprpm enable hyprbars
 hyprpm enable hyprexpo
 ```
 
+#### Build Castle Shell apps
+note: this is only necessary if you're using the main branch for now, it is not recommended to use the main branch
+
+Easy commands you can Ctrl+C (Copy) Ctrl+Shift+v into your term:
+```
+git clone https://github.com/KCkingcollin/castle-shell
+cd castle-shell/color-checker
+sudo go build -o /usr/bin/color-checker
+```
 
 #### Other/optional
 I personally use these, but they can be changed in ``~/.config/hypr/custom/settings.conf`` under "VARIABLES".
