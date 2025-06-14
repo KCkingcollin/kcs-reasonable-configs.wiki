@@ -71,7 +71,7 @@ gtk4
 rofi-wayland
 neovim
 kitty
-neofetch
+fastfetch
 zsh
 zsh-autosuggestions
 zsh-syntax-highlighting
@@ -85,7 +85,7 @@ go
 ```
 Easy commands you can Ctrl+C (Copy) Ctrl+Shift+v into your term
 ```
-sudo pacman -S hyprland hyprpaper waybar swaync playerctl polkit-gnome gnome-keyring pipewire wireplumber xdg-desktop-portal-hyprland otf-geist-mono-nerd otf-font-awesome pavucontrol nm-connection-editor networkmanager blueman git cpio meson cmake npm gtk2 gtk3 gtk4 hyprwayland-scanner rofi-wayland neovim kitty zsh zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search neofetch python xdg-desktop-portal xdg-desktop-portal-gtk xdg-user-dirs firefox go
+sudo pacman -S hyprland hyprpaper waybar swaync playerctl polkit-gnome gnome-keyring pipewire wireplumber xdg-desktop-portal-hyprland otf-geist-mono-nerd otf-font-awesome pavucontrol nm-connection-editor networkmanager blueman git cpio meson cmake npm gtk2 gtk3 gtk4 hyprwayland-scanner rofi-wayland neovim kitty zsh zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search fastfetch python xdg-desktop-portal xdg-desktop-portal-gtk xdg-user-dirs firefox go
 ```
 
 
@@ -113,9 +113,9 @@ hyprexpo
 Easy commands you can Ctrl+C (Copy) Ctrl+Shift+v into your term:
 ```
 hyprpm update
-hyprpm add add https://github.com/outfoxxed/hy3
+hyprpm add https://github.com/outfoxxed/hy3
 hyprpm enable hy3
-hyprpm add https://github.com/KCkingcollin/castle-shell-plugins
+hyprpm add https://github.com/hyprwm/hyprland-plugins
 hyprpm enable hyprbars
 hyprpm enable hyprexpo
 ```
