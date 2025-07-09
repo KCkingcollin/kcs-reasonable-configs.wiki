@@ -3,29 +3,11 @@ If you're on something other than arch then I'm sorry to say I will not be able 
 ## Install Script
 
 If you use arch you can use this script instead of doing all the steps individually, HOWEVER this script will OVERWRITE you're configs and install all the optional apps as well, it'll also make a backup of any old configs in their respective folders with the ".bac" extension.
-#### 1. Download the [install script](https://github.com/KCkingcollin/kcs-reasonable-configs/blob/main/Install.sh)
 
-You can do this in the terminal with:
-
-note: you'll need to install ``git``
+note: youll need to be on a arch based distro
 
 ```
-git clone -b stable https://github.com/KCkingcollin/kcs-reasonable-configs
-cd kcs-reasonable-configs
-```
-or for the dev branch (not recommended)
-```
-git clone https://github.com/KCkingcollin/kcs-reasonable-configs
-cd kcs-reasonable-configs
-```
-
-#### 2. Now run the script in a terminal (you will need to give sudo your password)
-
-note: MAKE SURE you do ``source`` rather than just running it normally.
-note2: it should be possible to run the current script in main normally.
-
-```
-source Install.sh
+source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/main/Install.sh)
 ```
 
 That's it really, Just login normally.
