@@ -6,8 +6,13 @@ If you use arch you can use this script instead of doing all the steps individua
 
 note: youll need to be on a arch based distro
 
+For the main but experimental version use:
 ```
 source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/main/Install.sh)
+```
+For the stable branch use:
+```
+source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/stable/Install.sh)
 ```
 
 That's it really, Just login normally.
