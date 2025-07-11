@@ -8,11 +8,11 @@ note: youll need to be on a arch based distro
 
 For the main but experimental version use:
 ```
-source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/main/Install.sh main)
+source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/main/Install.sh) main
 ```
 For the stable branch use:
 ```
-source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/stable/Install.sh stable)
+source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/stable/Install.sh) stable
 ```
 
 That's it really, Just login normally.
