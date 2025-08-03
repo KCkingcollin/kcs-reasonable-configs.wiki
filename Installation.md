@@ -17,7 +17,8 @@ That's it really, Just login normally after selecting hyprland as your environme
 
 There will be a first time hyprpm setup at login, but it shouldn't take long, after that it'll be fully ready to use.
 
-note: Depending on the previous DE, you might get drooped into a black screen. DON'T PANIC, just press Ctrl+Alt+F1 or try F2-F9 if F1 doesn't show the gdm login.
+note:  
+Depending on the previous DE, you might get drooped into a black screen. DON'T PANIC, just press Ctrl+Alt+F1 or try F2-F9 if F1 doesn't show the login screen.
 
 ## Manual Installation
 
@@ -169,7 +170,7 @@ sudo cp -rf ./theme-check.service ./waybar-hyprland.service /usr/lib/systemd/use
 ```
 
 note:  
-If for some reason you installed everything in Hyprland and haven't restated Hyprland you may want to do so now just in case.
+If for some reason you installed everything in Hyprland and haven't restarted Hyprland you may want to do so now just in case.
 
 ### Set up
 
