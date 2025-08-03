@@ -1,11 +1,11 @@
-If you're on something other than arch then I'm sorry to say I will not be able to help you.
+If you're on something other than arch or an arch based distro then I'm sorry to say I will not be able to help you.
 
 ## Install Script
 
-If you use arch you can use this script instead of doing all the steps individually, HOWEVER this script will OVERWRITE you're configs and install all the optional apps as well, it'll also make a backup of any old configs in their respective folders with the ".bac" extension.
+If you use arch you can use this script instead of doing all the steps individually, HOWEVER this script will OVERWRITE your configs, it'll also make a backup of any old configs in their respective folders with the ".bac" extension.
 
 note:  
-youll need to be on a arch based distro
+you'll need to be on a arch based distro
 
 ```
 source <(curl -s https://raw.githubusercontent.com/KCkingcollin/kcs-reasonable-configs/refs/heads/main/Install.sh) main
@@ -18,7 +18,6 @@ That's it really, Just login normally after selecting hyprland as your environme
 There will be a first time hyprpm setup at login, but it shouldn't take long, after that it'll be fully ready to use.
 
 note: Depending on the previous DE, you might get drooped into a black screen. DON'T PANIC, just press Ctrl+Alt+F1 or try F2-F9 if F1 doesn't show the gdm login.
-
 
 ## Manual Installation
 
