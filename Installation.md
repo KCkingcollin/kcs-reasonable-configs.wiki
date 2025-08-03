@@ -192,7 +192,7 @@ If for some reason you installed everything in Hyprland and haven't restarted Hy
 1. Set zsh as your default shell with this command ``chsh -s /bin/zsh $USER``
 
 note:  
-If you installed the configs for root as well then you'll need to run ``chsh -s /bin/zsh $USER``
+If you installed the configs for root as well then you'll need to run ``chsh -s /bin/zsh root``
 
 #### 4. Flatpak
 1. Just copy these commands to fix flatpak themes
